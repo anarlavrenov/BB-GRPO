@@ -61,7 +61,7 @@ Hyperparameters are set in `const.py`. The bonus weight is `BONUS_LAMBDA` (0.75 
 
 ```bibtex
 @misc{lavrenov2026bbgrpo,
-      title={{BB-GRPO}: A One-Line Uncentered Brevity Bonus for Chain-of-Thought Compression},
+      title={{BB-GRPO}: An Uncentered Brevity Bonus for Chain-of-Thought Compression},
       author={Anar Lavrenov},
       year={2026},
       note={TODO: add the arXiv identifier}
