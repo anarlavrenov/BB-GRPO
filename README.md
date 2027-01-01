@@ -2,7 +2,7 @@
 
 Official implementation of the paper **"BB-GRPO: An Uncentered Brevity Bonus for Chain-of-Thought Compression"**.
 
-Paper: <!-- TODO: add the arXiv link -->
+Paper: [arXiv:2612.50540](https://arxiv.org/abs/2612.50540)
 
 BB-GRPO is a small modification of GRPO that shortens the reasoning of thinking models. After group normalization, every correct response receives an additive bonus proportional to how much shorter its reasoning is than the longest correct reasoning in the same group. The bonus is non-negative and is not centered, so a correct response is never penalized for its length. Both the bonus and the policy loss are computed on reasoning tokens only.
 
@@ -64,6 +64,9 @@ Hyperparameters are set in `const.py`. The bonus weight is `BONUS_LAMBDA` (0.75 
       title={{BB-GRPO}: An Uncentered Brevity Bonus for Chain-of-Thought Compression},
       author={Anar Lavrenov},
       year={2026},
-      note={TODO: add the arXiv identifier}
+      eprint={2612.50540},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.50540}
 }
 ```
